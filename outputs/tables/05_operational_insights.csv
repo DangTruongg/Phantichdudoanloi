@@ -1,0 +1,8 @@
+Recommendation,Action
+Deploy Best Classification Model,"Deploy random_forest with F1=0.974, PR-AUC=0.957"
+Monitor High-Risk Machine Clusters,Focus maintenance efforts on 1 high-risk clusters
+Implement Predictive Tool Wear Monitoring,Use linear_regression with MAE=55.38 min for predictive maintenance
+Use Semi-Supervised Learning for Rare Failures,Apply self-training with +0.035 F1 improvement when labels are scarce
+Establish Preventive Maintenance Schedule,Schedule maintenance based on cluster profiles with risk stratification
+Investigate Failure-Condition Associations,Use association rules for condition-based failure prevention
+Real-time Anomaly Detection System,Implement isolation forest for early anomaly detection

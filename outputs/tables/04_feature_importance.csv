@@ -1,0 +1,48 @@
+Feature,Importance
+HasFailure,0.29268363020644783
+FailureCount,0.25955740092180096
+SensorVariance,0.05295553571303001
+Rotational speed [rpm],0.04910236009234913
+TorqueSpeed_ratio,0.04540058691973178
+Rotational speed [rpm]_scaled,0.04323610711796343
+Torque [Nm],0.04299224360667274
+Torque [Nm]_scaled,0.037147459128593255
+RotSpeed_bin,0.025775653657169478
+Torque_bin,0.019786279728843836
+TempDiff,0.013110479580224337
+Torque [Nm]_std5,0.00956104313949993
+Rotational speed [rpm]_std10,0.006472631673998772
+Rotational speed [rpm]_std5,0.006044946077519076
+Torque [Nm]_std10,0.006036007478791611
+Air temperature [K]_mean5,0.005911078769872838
+Rotational speed [rpm]_mean5,0.005578179406836359
+Air temperature [K]_mean10,0.005234282402187044
+Air temperature [K]_lag3,0.004199579029648745
+Air temperature [K],0.003962592303067953
+Rotational speed [rpm]_lag1,0.0038715445829283087
+Air temperature [K]_lag2,0.0036382892984090135
+Torque [Nm]_mean5,0.003613628760676982
+Torque [Nm]_lag1,0.0035968230798945904
+Rotational speed [rpm]_mean10,0.003551003118648943
+Torque [Nm]_lag3,0.003323617952005471
+Air temperature [K]_lag1,0.0032972152056104033
+Torque [Nm]_mean10,0.0032417535859982443
+Rotational speed [rpm]_lag3,0.0031936043231833187
+Torque [Nm]_lag2,0.003093755173512247
+Air temperature [K]_scaled,0.002992599991515248
+TempMean,0.002813346165174731
+Air temperature [K]_std10,0.002739354679137768
+Process temperature [K]_mean10,0.0022698438154065055
+Rotational speed [rpm]_lag2,0.002197556310602164
+Process temperature [K]_std10,0.002134875328031189
+Process temperature [K]_mean5,0.0021189566069887175
+Process temperature [K],0.0020149709469565067
+Process temperature [K]_scaled,0.001683054846829903
+Air temperature [K]_std5,0.0016576125975985327
+Process temperature [K]_lag1,0.0016014644174302765
+Process temperature [K]_lag2,0.0014932604172862428
+Process temperature [K]_lag3,0.001376954554937587
+Process temperature [K]_std5,0.001372827362636618
+Type_encoded,0.0011798935793504162
+AirTemp_bin,0.0009146001163275916
+ProcTemp_bin,0.00026951622867348745

@@ -1,0 +1,11 @@
+Aspect,Value
+Dataset Size,"10,000"
+Training Samples,"8,000"
+Test Samples,"2,000"
+Total Features,47
+Failure Rate (Train),3.75%
+Failure Rate (Test),1.95%
+Imbalance Ratio,25.7:1
+Tool Wear Min,0.00
+Tool Wear Max,253.00
+Tool Wear Mean,108.38

@@ -1,0 +1,6 @@
+,Machine failure,Machine failure,Machine failure,Tool wear [min],Tool wear [min],Tool wear [min],Tool wear [min],Rotational speed [rpm],Rotational speed [rpm],Torque [Nm],Torque [Nm]
+,count,sum,mean,mean,std,min,max,mean,std,mean,std
+Cluster,,,,,,,,,,,
+0,3929,205,0.052,109.247,63.985,0,253,1469.811,92.673,43.647,7.741
+1,4006,88,0.022,106.084,63.177,0,246,1473.781,94.373,43.292,7.704
+2,2065,46,0.022,109.108,63.887,0,244,1796.081,196.463,26.612,5.153

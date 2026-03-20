@@ -1,0 +1,3 @@
+Chạy toàn bộ quy trình dự báo: python3 scripts/run_pipeline.py
+Chạy tất cả Jupyter notebooks: python3 scripts/run_papermill.py
+Chạy giao diện Streamlit: streamlit run app.py

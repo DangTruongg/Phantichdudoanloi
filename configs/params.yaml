@@ -1,0 +1,94 @@
+paths:
+  raw_data: "data/raw/ai4i2020.csv"
+  processed_data: "data/processed/data_processed.parquet"
+  models_dir: "outputs/models"
+  figures_dir: "outputs/figures"
+  tables_dir: "outputs/tables"
+  reports_dir: "outputs/reports"
+
+random_seed: 42
+
+preprocessing:
+  train_test_split: 0.8
+  test_shuffle: false
+  scale_method: "standard"
+  
+  sensor_bins:
+    temperature: 5
+    rotational_speed: 10
+    torque: 10
+
+mining:
+  apriori_min_support: 0.05
+  apriori_min_confidence: 0.3
+  
+  clustering:
+    n_clusters: 3
+    algorithm: "kmeans"
+
+modeling:
+  classification:
+    models:
+      - name: "logistic_regression"
+        hyperparams:
+          max_iter: 2000
+          solver: "lbfgs"
+          class_weight: "balanced"
+      - name: "random_forest"
+        hyperparams:
+          n_estimators: 300
+          max_depth: 20
+          min_samples_split: 3
+          min_samples_leaf: 1
+          class_weight: "balanced"
+      - name: "xgboost"
+        hyperparams:
+          n_estimators: 300
+          max_depth: 8
+          learning_rate: 0.05
+          scale_pos_weight: 15.0
+          subsample: 0.8
+          colsample_bytree: 0.8
+      - name: "lightgbm"
+        hyperparams:
+          n_estimators: 300
+          max_depth: 8
+          learning_rate: 0.05
+          scale_pos_weight: 15.0
+          num_leaves: 31
+  
+  regression:
+    models:
+      - name: "linear_regression"
+        hyperparams: {}
+      - name: "random_forest"
+        hyperparams:
+          n_estimators: 300
+          max_depth: 20
+          min_samples_split: 3
+          min_samples_leaf: 1
+      - name: "xgboost"
+        hyperparams:
+          n_estimators: 300
+          max_depth: 8
+          learning_rate: 0.05
+          subsample: 0.8
+          colsample_bytree: 0.8
+      - name: "lightgbm"
+        hyperparams:
+          n_estimators: 300
+          max_depth: 8
+          learning_rate: 0.05
+          num_leaves: 31
+
+semi_supervised:
+  label_ratios: [0.05, 0.10, 0.20]
+  self_training:
+    threshold: 0.95
+    max_iter: 20
+    batch_size: 50
+
+colors:
+  primary: "#4F6367"
+  secondary: "#EEF5DB"
+  accent: "#FE5F55"
